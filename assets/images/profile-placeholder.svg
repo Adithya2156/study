@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#1d4ed8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="40" y1="40" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="#070b19"/>
+  <rect width="400" height="400" rx="28" fill="url(#bgGlow)"/>
+  <!-- Subtle grid -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="100" x2="400" y2="100"/>
+    <line x1="0" y1="200" x2="400" y2="200"/>
+    <line x1="0" y1="300" x2="400" y2="300"/>
+    <line x1="100" y1="0" x2="100" y2="400"/>
+    <line x1="200" y1="0" x2="200" y2="400"/>
+    <line x1="300" y1="0" x2="300" y2="400"/>
+  </g>
+  <!-- Outer orbital ring -->
+  <circle cx="200" cy="190" r="118" stroke="url(#ringGrad)" stroke-width="2" stroke-dasharray="8 8" opacity="0.7"/>
+  <circle cx="200" cy="190" r="96" fill="#0d152a" stroke="url(#ringGrad)" stroke-width="2.5"/>
+  <!-- Stylized silhouette -->
+  <circle cx="200" cy="160" r="34" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M138 256c6-34 32-52 62-52s56 18 62 52" fill="#1e293b" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+  <!-- Label -->
+  <rect x="115" y="328" width="170" height="32" rx="16" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.4"/>
+  <text x="200" y="349" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="0.5">PROFILE PLACEHOLDER</text>
+</svg>

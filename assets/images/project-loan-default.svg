@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060b19"/>
+      <stop offset="100%" stop-color="#0b1730"/>
+    </linearGradient>
+    <linearGradient id="line1" x1="80" y1="260" x2="560" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="area1" x1="0" y1="90" x2="0" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg1)"/>
+  <!-- Grid lines -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.6">
+    <line x1="60" y1="80" x2="580" y2="80"/>
+    <line x1="60" y1="140" x2="580" y2="140"/>
+    <line x1="60" y1="200" x2="580" y2="200"/>
+    <line x1="60" y1="260" x2="580" y2="260"/>
+  </g>
+  <!-- Area & curve -->
+  <path d="M80 260 C150 250, 200 190, 260 205 C320 220, 380 130, 440 120 C500 110, 530 95, 560 85 L560 290 L80 290 Z" fill="url(#area1)"/>
+  <path d="M80 260 C150 250, 200 190, 260 205 C320 220, 380 130, 440 120 C500 110, 530 95, 560 85" stroke="url(#line1)" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Data nodes -->
+  <circle cx="170" cy="225" r="6" fill="#060b19" stroke="#3b82f6" stroke-width="3"/>
+  <circle cx="260" cy="205" r="6" fill="#060b19" stroke="#3b82f6" stroke-width="3"/>
+  <circle cx="440" cy="120" r="7" fill="#060b19" stroke="#22d3ee" stroke-width="3"/>
+  <circle cx="560" cy="85" r="7" fill="#22d3ee"/>
+  <!-- Floating badge -->
+  <rect x="44" y="34" width="196" height="32" rx="16" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.45"/>
+  <circle cx="64" cy="50" r="4" fill="#22d3ee"/>
+  <text x="78" y="54" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="600">RISK CLASSIFICATION</text>
+  <!-- Mini bar chart -->
+  <rect x="430" y="210" width="22" height="50" rx="4" fill="#1e3a8a"/>
+  <rect x="462" y="188" width="22" height="72" rx="4" fill="#2563eb"/>
+  <rect x="494" y="164" width="22" height="96" rx="4" fill="#0ea5e9"/>
+  <rect x="526" y="140" width="22" height="120" rx="4" fill="#22d3ee"/>
+</svg>
